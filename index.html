@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>m3s-lab | Software testing</title>
+<meta name="description" content="Software testing for web, mobile and APIs: test automation, performance testing and hands-on QA. Most experienced in iGaming and betting.">
+<link rel="canonical" href="https://milossreckovic.github.io/m3s-lab/">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<meta name="theme-color" content="#0a1424">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="m3s-lab">
+<meta property="og:title" content="m3s-lab | Software testing">
+<meta property="og:description" content="Test automation, performance testing and hands-on QA for web, mobile and APIs.">
+<meta property="og:url" content="https://milossreckovic.github.io/m3s-lab/">
+<meta property="og:image" content="https://milossreckovic.github.io/m3s-lab/assets/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a href="#top" aria-label="m3s-lab, home"><img src="assets/logo-tamna-podloga.svg" alt="m3s-lab" width="154" height="46"></a>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#igaming">iGaming</a>
+      <a href="#work">Work</a>
+      <a href="#team">Team</a>
+      <a class="btn small" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>We test your software before your users do.</h1>
+        <p class="lead">m3s-lab tests web apps, mobile apps and APIs. We automate the checks you repeat, measure how your system holds up under load, and report what breaks. Our deepest experience is in iGaming and betting.</p>
+        <p class="actions"><a class="btn" href="#contact">Tell us what to test</a><a class="btn line" href="#services">See services</a></p>
+      </div>
+      <figure class="run">
+        <figcaption><b>Regression run</b><span>Example report</span></figcaption>
+        <ul>
+          <li><i class="ok">Pass</i>Sign up with a new email</li>
+          <li><i class="ok">Pass</i>Login locks after repeated failures</li>
+          <li><i class="ok">Pass</i>Search returns matching items</li>
+          <li class="bad"><i>Fail</i><div>Refund returns the full amount<small>Expected 49.90, got 49.00. Decimals are dropped when a refund is split. Steps and API log attached.</small></div></li>
+          <li><i class="ok">Pass</i>Order history loads on Android</li>
+          <li><i class="ok">Pass</i>API rejects an expired token</li>
+        </ul>
+        <p><b>5</b> passed <b class="f">1</b> failed</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <h2>What we test, and how</h2>
+      <p class="sub">Take one service for a single release, or combine them into QA for the whole product.</p>
+      <div class="rows">
+        <article><h3>Test automation</h3><p>UI and end-to-end tests that run on every change, so regression stops eating your release days.</p><small>Playwright, Selenium, TypeScript, C#, Java, NUnit, TestNG</small></article>
+        <article><h3>API and database testing</h3><p>We check requests, responses, error handling and what actually lands in the database.</p><small>REST, Postman, Swagger, SQL Server, MySQL</small></article>
+        <article><h3>Performance testing</h3><p>Load, stress and endurance tests that show where your system slows down, and at how many users.</p><small>Apache JMeter, Grafana</small></article>
+        <article><h3>Mobile testing</h3><p>Functional, regression, compatibility and UI checks on Android and iOS before you submit a build.</p><small>Android, iOS</small></article>
+        <article><h3>Manual and exploratory testing</h3><p>A tester who thinks like a user, and looks for the problems a script would walk past.</p><small>Functional, regression, end-to-end, UI and UX</small></article>
+        <article><h3>QA setup and CI/CD</h3><p>Test strategy, test plans, a clear defect process, and automated tests wired into your pipeline.</p><small>GitHub Actions, Jenkins, Jira, Confluence</small></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="igaming" id="igaming">
+    <div class="wrap">
+      <div>
+        <h2>Most at home in iGaming and betting</h2>
+        <p>Our founder spent more than three years testing iGaming platforms at Lottomatica Group, first in test automation and then in performance engineering. We know where these products tend to break.</p>
+        <p>We have also tested financial applications and mobile apps, and the same methods carry over to any product.</p>
+        <p class="note">We do software testing. We do not certify games or RNGs.</p>
+      </div>
+      <ul>
+        <li><b>Wallet and balance</b>Deposits, withdrawals, bonuses and rounding</li>
+        <li><b>Bets and game rounds</b>Placement, results, interrupted sessions</li>
+        <li><b>Responsible gaming</b>Deposit limits, time limits, self-exclusion</li>
+        <li><b>Integrations</b>Game providers, payments, backend APIs</li>
+        <li><b>Peak traffic</b>Behaviour when a big match starts</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <h2>Look at the code first</h2>
+      <p class="sub">These are our own public projects. Open them to see how we structure tests and report results.</p>
+      <div class="projects">
+        <article class="main">
+          <p class="big">121</p>
+          <p>automated tests in one public project</p>
+          <h3>iGaming QA AI Lab</h3>
+          <p>A simulated casino with accounts, a wallet, slots and responsible gaming limits, tested through the UI and the API. It also compares scripted tests with AI-assisted exploratory testing.</p>
+          <p class="links"><a href="https://milossreckovic.github.io/igaming-qa-ai-lab/">Live test report</a><a href="https://github.com/MilosSreckovic/igaming-qa-ai-lab">Code</a></p>
+        </article>
+        <div>
+          <article><h3>JMeter performance framework</h3><p>Smoke, load, stress and endurance scenarios with pass and fail thresholds.</p><p class="links"><a href="https://github.com/MilosSreckovic/jmeter-performance-framework">Code</a></p></article>
+          <article><h3>Playwright API framework</h3><p>TypeScript API tests with a reusable client, dynamic data and CI reports.</p><p class="links"><a href="https://github.com/MilosSreckovic/qa-automation-exercise-typeScript-playwright">Code</a></p></article>
+          <article><h3>Selenium C# framework</h3><p>End-to-end UI tests with page objects and screenshots on failure.</p><p class="links"><a href="https://github.com/MilosSreckovic/selenium-csharp-nunit-framework">Code</a></p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="process">
+    <div class="wrap">
+      <h2>How a project runs</h2>
+      <ol>
+        <li><h3>Talk</h3><p>You show us the product and tell us what worries you.</p></li>
+        <li><h3>Plan</h3><p>We agree on scope, risks and priorities in writing.</p></li>
+        <li><h3>Test</h3><p>We test and report defects as we find them, in your tracker.</p></li>
+        <li><h3>Hand over</h3><p>You get a summary, and any test code stays in your repository.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="team" id="team">
+    <div class="wrap">
+      <h2>Team</h2>
+      <p class="sub">You know who is testing your product, and you talk to them directly.</p>
+      <div id="people"></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Tell us what to test</h2>
+        <p>Write a few lines about your product, what you need tested and when you plan to release. A link helps.</p>
+      </div>
+      <div>
+        <a class="mail" href="mailto:milossreckovic37@gmail.com?subject=Testing%20request">milossreckovic37@gmail.com</a>
+        <p class="actions"><button class="btn" id="copy" type="button">Copy email</button><a class="btn dark" href="https://www.linkedin.com/in/milos-sreckovic/">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-tamna-podloga.svg" alt="m3s-lab" width="120" height="36">
+    <p>Software testing. Belgrade, Serbia.</p>
+    <p><a href="https://github.com/MilosSreckovic">GitHub</a></p>
+  </div>
+</footer>
+
+<script src="team.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
