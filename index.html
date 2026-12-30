@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>m3s-lab | Software testing</title>
-<meta name="description" content="Software testing for web, mobile and APIs: test automation, performance testing and hands-on QA. Most experienced in iGaming and betting.">
+<meta name="description" content="Software testing for web, mobile and APIs: test automation, performance testing and hands-on QA on phones, tablets and TVs. Most experienced in iGaming and betting.">
 <link rel="canonical" href="https://milossreckovic.github.io/m3s-lab/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -33,7 +33,7 @@
     <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       <a href="#services">Services</a>
-      <a href="#igaming">iGaming</a>
+      <a href="#experience">Experience</a>
       <a href="#work">Work</a>
       <a href="#team">Team</a>
       <a class="btn small" href="#contact">Get in touch</a>
@@ -46,7 +46,7 @@
     <div class="wrap">
       <div>
         <h1>We test your software before your users do.</h1>
-        <p class="lead">m3s-lab tests web apps, mobile apps and APIs. We automate the checks you repeat, measure how your system holds up under load, and report what breaks. Our deepest experience is in iGaming and betting.</p>
+        <p class="lead">m3s-lab is a team of experienced testers. We have tested betting and live score sites, banking products, warehouse systems and live streaming, on phones, tablets, TVs and desktop.</p>
         <p class="actions"><a class="btn" href="#contact">Tell us what to test</a><a class="btn line" href="#services">See services</a></p>
       </div>
       <figure class="run">
@@ -56,7 +56,7 @@
           <li><i class="ok">Pass</i>Login locks after repeated failures</li>
           <li><i class="ok">Pass</i>Search returns matching items</li>
           <li class="bad"><i>Fail</i><div>Refund returns the full amount<small>Expected 49.90, got 49.00. Decimals are dropped when a refund is split. Steps and API log attached.</small></div></li>
-          <li><i class="ok">Pass</i>Order history loads on Android</li>
+          <li><i class="ok">Pass</i>Stream resumes on a smart TV</li>
           <li><i class="ok">Pass</i>API rejects an expired token</li>
         </ul>
         <p><b>5</b> passed <b class="f">1</b> failed</p>
@@ -72,9 +72,30 @@
         <article><h3>Test automation</h3><p>UI and end-to-end tests that run on every change, so regression stops eating your release days.</p><small>Playwright, Selenium, TypeScript, C#, Java, NUnit, TestNG</small></article>
         <article><h3>API and database testing</h3><p>We check requests, responses, error handling and what actually lands in the database.</p><small>REST, Postman, Swagger, SQL Server, MySQL</small></article>
         <article><h3>Performance testing</h3><p>Load, stress and endurance tests that show where your system slows down, and at how many users.</p><small>Apache JMeter, Grafana</small></article>
-        <article><h3>Mobile testing</h3><p>Functional, regression, compatibility and UI checks on Android and iOS before you submit a build.</p><small>Android, iOS</small></article>
+        <article><h3>Mobile testing</h3><p>Functional, regression, compatibility and UI checks on Android and iOS before you submit a build.</p><small>Android and iOS, phones and tablets</small></article>
         <article><h3>Manual and exploratory testing</h3><p>A tester who thinks like a user, and looks for the problems a script would walk past.</p><small>Functional, regression, end-to-end, UI and UX</small></article>
         <article><h3>QA setup and CI/CD</h3><p>Test strategy, test plans, a clear defect process, and automated tests wired into your pipeline.</p><small>GitHub Actions, Jenkins, Jira, Confluence</small></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience">
+    <div class="wrap">
+      <h2>What our testers have worked on</h2>
+      <p class="sub">Different products fail in different ways. This is where we have already looked for problems.</p>
+      <div class="cells">
+        <article><h3>Sports betting</h3><p>Odds, bet slips, settlement and account balance, before and during live matches.</p></article>
+        <article><h3>Live scores and results</h3><p>Fast updates, correct results and match pages that hold up when everyone opens them at once.</p></article>
+        <article><h3>Banking and finance</h3><p>Transactions, amounts, permissions and data that has to match in every system.</p></article>
+        <article><h3>Warehouse systems</h3><p>Stock levels, orders and status changes, from the screen to the database.</p></article>
+        <article><h3>Live streaming</h3><p>Start time, buffering, quality changes and recovery after a lost connection.</p></article>
+        <article><h3>Online casino</h3><p>Game rounds, wallet, bonuses and responsible gaming limits.</p></article>
+      </div>
+      <div class="devices">
+        <h3>Tested on the devices people use</h3>
+        <ul>
+          <li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="6" width="24" height="52" rx="5"/><path d="M29 50h6"/></svg>Phones</li><li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="6" width="40" height="52" rx="5"/><path d="M28 51h8"/></svg>Tablets</li><li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="10" width="56" height="36" rx="3"/><path d="M20 56h24"/></svg>TVs</li><li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="12" width="44" height="30" rx="3"/><path d="M4 52h56"/></svg>Desktop</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -84,7 +105,6 @@
       <div>
         <h2>Most at home in iGaming and betting</h2>
         <p>Our founder spent more than three years testing iGaming platforms at Lottomatica Group, first in test automation and then in performance engineering. We know where these products tend to break.</p>
-        <p>We have also tested financial applications and mobile apps, and the same methods carry over to any product.</p>
         <p class="note">We do software testing. We do not certify games or RNGs.</p>
       </div>
       <ul>
@@ -127,26 +147,67 @@
         <li><h3>Test</h3><p>We test and report defects as we find them, in your tracker.</p></li>
         <li><h3>Hand over</h3><p>You get a summary, and any test code stays in your repository.</p></li>
       </ol>
+      <h2 class="second">Take as much as you need</h2>
+      <div class="ways">
+        <article><h3>One release</h3><p>We check a version before it goes out and tell you what should stop the release.</p></article>
+        <article><h3>A fixed project</h3><p>A defined result, such as an automation framework, a load test or a full regression pass.</p></article>
+        <article><h3>Ongoing QA</h3><p>Our testers join your team, your sprints and your tools for as long as you need them.</p></article>
+      </div>
     </div>
   </section>
 
   <section class="team" id="team">
     <div class="wrap">
       <h2>Team</h2>
-      <p class="sub">You know who is testing your product, and you talk to them directly.</p>
+      <p class="sub">Experienced testers. You know who is testing your product, and you talk to them directly.</p>
       <div id="people"></div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <h2>Before you write to us</h2>
+      <div>
+        <details open><summary>What do you need to start?</summary><p>Access to a test version of the product and one person who can answer questions. Documentation helps, but we can start without it.</p></details>
+        <details><summary>Can you work with our tools?</summary><p>Yes. We report in your tracker, and we write tests in a language your team can maintain.</p></details>
+        <details><summary>Who owns the tests?</summary><p>You do. Test code, test cases and reports stay with you when we finish.</p></details>
+        <details><summary>Can you test before we have any QA process?</summary><p>Yes. We begin with the riskiest parts of the product, then set up a process that fits the size of your team.</p></details>
+        <details><summary>Will you sign an NDA?</summary><p>Yes, before you share anything confidential.</p></details>
+      </div>
     </div>
   </section>
 
   <section class="contact" id="contact">
     <div class="wrap">
-      <div>
+      <div class="side">
         <h2>Tell us what to test</h2>
-        <p>Write a few lines about your product, what you need tested and when you plan to release. A link helps.</p>
+        <p>Pick what applies and add a few words. It takes about a minute, and you do not need a finished specification.</p>
+        <h3>What happens next</h3>
+        <ol>
+          <li>We read your request and reply by email.</li>
+          <li>We have a short call and look at the product together.</li>
+          <li>You get a written proposal with scope, time and price.</li>
+        </ol>
+        <p class="direct">Prefer email?<br><a class="mail" href="mailto:milossreckovic37@gmail.com">milossreckovic37@gmail.com</a></p>
       </div>
-      <div>
-        <a class="mail" href="mailto:milossreckovic37@gmail.com?subject=Testing%20request">milossreckovic37@gmail.com</a>
-        <p class="actions"><button class="btn" id="copy" type="button">Copy email</button><a class="btn dark" href="https://www.linkedin.com/in/milos-sreckovic/">LinkedIn</a></p>
+      <form id="brief" novalidate>
+        <fieldset><legend>What should we test?</legend><div class="chips"><label class="chip"><input type="checkbox" name="product" value="Website or web app"><span>Website or web app</span></label><label class="chip"><input type="checkbox" name="product" value="Mobile app"><span>Mobile app</span></label><label class="chip"><input type="checkbox" name="product" value="TV app"><span>TV app</span></label><label class="chip"><input type="checkbox" name="product" value="API or backend"><span>API or backend</span></label><label class="chip"><input type="checkbox" name="product" value="Not sure yet"><span>Not sure yet</span></label></div></fieldset>
+        <fieldset><legend>What do you need?</legend><div class="chips"><label class="chip"><input type="checkbox" name="service" value="Manual testing"><span>Manual testing</span></label><label class="chip"><input type="checkbox" name="service" value="Test automation"><span>Test automation</span></label><label class="chip"><input type="checkbox" name="service" value="Performance testing"><span>Performance testing</span></label><label class="chip"><input type="checkbox" name="service" value="QA setup"><span>QA setup</span></label><label class="chip"><input type="checkbox" name="service" value="Need advice"><span>Need advice</span></label></div></fieldset>
+        <fieldset><legend>When?</legend><div class="chips"><label class="chip"><input type="radio" name="timing" value="As soon as possible"><span>As soon as possible</span></label><label class="chip"><input type="radio" name="timing" value="Within a month"><span>Within a month</span></label><label class="chip"><input type="radio" name="timing" value="Later"><span>Later</span></label><label class="chip"><input type="radio" name="timing" value="Ongoing"><span>Ongoing</span></label></div></fieldset>
+        <div class="two">
+          <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name"></span></p>
+          <p><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><span class="err" id="e-email"></span></p>
+          <p><label for="f-company">Company <em>optional</em></label><input id="f-company" name="company" autocomplete="organization"></p>
+          <p><label for="f-link">Link to the product <em>optional</em></label><input id="f-link" name="link" inputmode="url" autocomplete="url"></p>
+        </div>
+        <p><label for="f-msg">What worries you most?</label><textarea id="f-msg" name="message" rows="4" placeholder="For example: payments fail on some phones, and we release in three weeks." required aria-describedby="e-msg"></textarea><span class="err" id="e-msg"></span></p>
+        <p class="trap" aria-hidden="true"><label>Leave empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+        <button class="btn" type="submit">Send request</button>
+        <p class="fine">We use your details only to answer this request.</p>
+      </form>
+      <div class="done" id="done" role="status" tabindex="-1" hidden>
+        <h3></h3><p></p><pre></pre>
+        <p class="actions"><button class="btn" id="copy" type="button">Copy message</button><button class="btn pale" id="back" type="button">Edit request</button></p>
       </div>
     </div>
   </section>
@@ -160,7 +221,8 @@
   </div>
 </footer>
 
-<script src="team.js"></script>
-<script src="script.js"></script>
+<script src="config.js"></script>
+<script src="team.js?v=3"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
